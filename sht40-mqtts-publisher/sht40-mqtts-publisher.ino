@@ -104,7 +104,7 @@ void loop() {
 
   sensors_event_t humidity, temp;
   if (sht4.getEvent(&humidity, &temp)) {
-    Serial.printf("Temperature: %.1f °C, Humidity: %.1f %\n", temp.temperature, humidity.relative_humidity);
+    Serial.printf("Temperature: %.1f °C, Humidity: %.1f %%\n", temp.temperature, humidity.relative_humidity);
   } else {
     Serial.println("Failed to read from SHT40");
     return;
